@@ -111,7 +111,15 @@ const allSchemas = [...globalSchemas, ...schemas];
     <meta name="naver-site-verification" content="a8ae03a75bb265a4017d04a465097e631e53b998" />
     <meta name="google-site-verification" content="HplPACi14VV8baIVFNG-mBNQkeYEbq2XcOyAp1Tx7tw" />
 
+    <!-- 파비콘.
+         네이버 검색결과의 파비콘은 루트의 전통적인 /favicon.ico 를 받아 쓴다.
+         SVG 만 두면 읽지 못해 기본 지구본 아이콘이 대신 나온다.
+         ico 를 **가장 먼저** 선언하고, 최신 브라우저용 png/svg 를 뒤에 둔다. -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
 
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
